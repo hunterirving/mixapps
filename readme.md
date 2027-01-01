@@ -1,6 +1,6 @@
 # 💿 mixapps
 
-mixapps are like mixtapes or mix CDs, but packaged as <a href="https://hunterirving.github.io/web_workshop/pages/pwa">Progressive Web Apps</a> that you can install for offline use.
+mixapps are like mixtapes or mix CDs, but packaged as <a href="https://hunterirving.com/web_workshop/pages/pwa">Progressive Web Apps</a> that you can install for offline use.
 
 <p align="center">
 	<img src="readme_images/collection.jpeg" width="550">
@@ -63,7 +63,7 @@ once you install one, it's yours.<br><br>
 		- **Android**:
 			- **Firefox**: tap `⋮` → `··· More` → Add to Home screen → Add to home screen
 			- **Chrome**: tap `⋮` → Add to Home screen → Install
-		- for detailed PWA installation steps for your browser/OS, <a href="https://hunterirving.github.io/web_workshop/pages/pwa/">click here</a>.
+		- for detailed PWA installation steps for your browser/OS, <a href="https://hunterirving.com/web_workshop/pages/pwa/">click here</a>.
 	- after the initial download and cache, mixapps work completely offline and behave like native applications ⤵<br><br>
 	<img src="readme_images/lock_screen.jpeg" width="275"><br>
 	(pictured: integration with iOS lockscreen controls)
@@ -116,7 +116,7 @@ in practice the risk is small, because an attack needs **three** things to line 
 
 	a device that already trusts the CA from a previous run can skip this step.
 
-3. scan the second QR code to open your mixapp over HTTPS, then follow the <a href="https://hunterirving.github.io/web_workshop/pages/pwa">PWA installation instructions</a> for your device/OS to add it to your homescreen. after the initial installation and cache, mixapps work completely offline. they no longer need the network, server, or certificate.
+3. scan the second QR code to open your mixapp over HTTPS, then follow the <a href="https://hunterirving.com/web_workshop/pages/pwa">PWA installation instructions</a> for your device/OS to add it to your homescreen. after the initial installation and cache, mixapps work completely offline. they no longer need the network, server, or certificate.
 
 <h3 id="cleaning-up">cleaning up</h3>
 

@@ -450,7 +450,7 @@ def serve_https(local_ip, base_path, ca_httpd=None):
 		print("=" * 59)
 		print_qr_code(https_url, "Scan to open your mixapp over HTTPS:")
 		print(f"  {https_url}")
-		print("\nThen install it as a PWA: https://hunterirving.github.io/web_workshop/pages/pwa")
+		print("\nThen install it as a PWA: https://hunterirving.com/web_workshop/pages/pwa")
 		print("\nPress Ctrl+C to stop the server(s)")
 
 		try:
